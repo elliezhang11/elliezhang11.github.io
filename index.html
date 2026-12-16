@@ -4,21 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Xiaoyue Zhang’s research portfolio in data science and empirical finance.">
-  <meta name="theme-color" content="#f3f0ec">
+  <meta name="theme-color" content="#faf8f5">
   <title>Xiaoyue Zhang | Research Portfolio</title>
   <link rel="stylesheet" href="./styles.css">
   <style>
-    :root { --paper: #f3f0ec; }
+    :root { --paper: #faf8f5; }
     .hero .intro { align-self: center; min-width: 0; container-type: inline-size; }
     .hero h1 { font-size: min(6.5rem, 15cqw); white-space: nowrap; }
-    .hero-profile { display: grid; gap: 1rem; width: min(90%, 22rem); min-width: 0; justify-self: center; }
+    .hero-profile { display: grid; gap: 1rem; width: min(90%, 22rem); min-width: 0; justify-self: center; align-self: center; }
     .profile-photo-frame { width: min(65%, 12rem); aspect-ratio: 3 / 4; justify-self: center; overflow: hidden; border-radius: .5rem; }
     .profile-photo { display: block; width: 100%; height: 100%; object-fit: contain; }
-    .hero-profile .focus { min-height: 0; align-items: center; padding: clamp(1.1rem, 2.5vw, 1.6rem); background: #e6e0d9; color: #302c28; border: 1px solid #d7cec5; }
-    .hero-profile .focus::before { display: none; }
-    .hero-profile .focus-text { padding: 0; background: none; }
-    .hero-profile .focus h2 { color: #5d5148; }
-    .hero-profile .focus p { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.32; }
+    .intro-interests { margin-top: 1.25rem; }
+    .intro-interests h2 { margin: 0 0 .25rem; font: inherit; font-weight: 700; color: #464038; }
+    .intro-interests p { margin: 0; color: #555047; line-height: 1.6; }
   </style>
 </head>
 <body>
@@ -36,6 +34,10 @@
       <div class="intro">
         <h1 id="name">Xiaoyue Zhang<span>.</span></h1>
         <p class="intro-copy">My research focuses on corporate finance, information disclosure, and the platform economy. In my work, I combine data science and econometrics to analyze textual and visual data.</p>
+        <div class="intro-interests">
+          <h2>Research Interests</h2>
+          <p>Corporate Finance · Information Disclosure · Platform Economy · Generative AI</p>
+        </div>
         <div class="actions">
           <a class="button" href="#research">Explore my research</a>
           <a class="button secondary" href="mailto:xiaoyue.zhang20@outlook.com">Email me</a>
@@ -45,12 +47,6 @@
         <div class="profile-photo-frame">
           <img class="profile-photo" src="./xiaoyue-portrait.png" width="1086" height="1448" alt="Portrait of Xiaoyue Zhang">
         </div>
-        <aside class="focus" aria-labelledby="focus-title">
-          <div class="focus-text">
-            <h2 id="focus-title">Research interests</h2>
-            <p>Corporate Finance<br>Information Disclosure<br>Platform Economy<br>Generative AI</p>
-          </div>
-        </aside>
       </div>
     </section>
 
