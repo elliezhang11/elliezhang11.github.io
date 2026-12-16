@@ -18,6 +18,16 @@
     .intro-interests { margin-top: 1.25rem; }
     .intro-interests h2 { margin: 0 0 .25rem; font: inherit; font-weight: 700; color: #464038; }
     .intro-interests p { margin: 0; color: #555047; line-height: 1.6; }
+    @media (max-width: 42rem) {
+      .hero { gap: 1rem; padding-block: 2rem; }
+      .hero .intro { display: contents; }
+      .hero h1 { grid-row: 1; margin: 0; font-size: min(13.5vw, 5rem); }
+      .hero-profile { grid-row: 2; width: 7.5rem; justify-self: start; }
+      .profile-photo-frame { width: 100%; }
+      .hero .intro-copy { grid-row: 3; }
+      .intro-interests { grid-row: 4; margin-top: 0; }
+      .hero .actions { grid-row: 5; margin-top: .25rem; }
+    }
   </style>
 </head>
 <body>
